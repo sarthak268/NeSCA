@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="description" content="Sample-Efficient Learning of Novel Visual Concepts">
-    <meta name="keywords" content="Sample Efficient, Object Recognition, CoLLAs 2023">
+    <meta name="keywords" content="Action Anticipation, Transformers, Human-Robot Collaboration">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Sample-Efficient Learning of Novel Visual Concepts</title>
     <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
@@ -123,14 +123,14 @@
             <!--/ Abstract. -->
 
             <!-- Paper video. -->
-            <div class="columns is-centered has-text-centered">
+            <!-- <div class="columns is-centered has-text-centered">
                 <div class="column is-four-fifths">
                     <h2 class="title is-3">Introduction Video (7 Minutes)</h2>
                     <div class="publication-video">
                         <iframe width="560" height="315" src="https://www.youtube.com/embed/S4GyhYA7HtE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                     </div>
                 </div>
-            </div>
+            </div> -->
             <!--/ Paper video. -->
         </div>
     </section>
@@ -142,20 +142,13 @@
 
                 <div class="rows is-centered ">
                     <di v class="row is-full-width">
-                        <h2 class="title is-3"><span class="dcliport">Learning Novel Concepts</span></h2>
+                        <h2 class="title is-3"><span class="dcliport">Human-Robot Collaboration Demonstrations</span></h2>
 
 
                         <!-- <h3 class="title is-4">Approach</h3> -->
                         <div class="content has-text-justified">
                             <p>
-                                This work presents an approach to achieve novel object recognition in a few-shot manner by synergistically combining the processing capabilities of neural image pipelines with the interpretability and expandability of symbolic knowledge in the form of
-                                a knowledge graph. This unique combination allows our approach to utilize symbolic knowledge during inference to detect visible objects and identify their non-visual properties, including attributes and affordances. This
-                                architecture also allows easy integration of novel concepts through addition of further domain knowledge to the graph.
-                            </p>
-                            <p>
-                                Our proposed approach demonstrates state-of-the-art performance in novel object recognition, outperforming existing methods when evaluated on the COCO novel object detection dataset. Additionally, it goes beyond existing work by allowing users to learn
-                                novel non-visual concepts in a few-shot manner. As an illustrative example, our approach successfully learns the concept of "edible" from just five sample images that demonstrate its usage in the context of hot-dogs, pizza,
-                                and sandwiches.
+                                Demo 1
                             </p>
 
                         </div>
@@ -167,10 +160,10 @@
                                 <!-- Visual Effects. -->
                                 <div class="column">
                                     <div class="content">
-                                        <h2 class="title is-5">Learning Novel Attributes</h2>
-                                        <img src="static/assets/node_addition_attr.png" alt="Novel Attributes" width="100%">
+                                        <h2 class="title is-5">Demo 111</h2>
+                                        <img src="static/assets/node_addition_attr.png" alt="Demo1" width="100%">
                                         <p>
-                                            Novel attributes are learned in a five- and fifteen-shot manner. Results are reported on 100 test images, 50 of which showed the novel concept.
+                                            Skill description
                                         </p>
                                     </div>
                                 </div>
@@ -189,19 +182,49 @@
                                     </div>
                                 </div>
                             </div>
-                            <!--/ Matting. -->
-                            <div class="content has-text-justified">
-                                <p>
-                                    By integrating neural image processing and symbolic knowledge, our approach bridges the gap between visual recognition and conceptual understanding. This advancement not only enhances object recognition tasks but also opens up exciting possibilities for
-                                    capturing and leveraging non-visual knowledge in an efficient manner. To add a novel concept to the graph, the novel concept is added as an additional output neuron to the final classifier and is added to the knowledge
-                                    graph itself. In order to integrate the novel node into the graph, we introduce a novel multimodal transformer called RelaTe. This transformer leverages GloVe word embeddings to identify relevant connections between
-                                    the novel concept and other, already existing, nodes in the knowledge graph, utilizing contextual information from a small set of sample images, thus eliminating the need for further human involvement.
-                                </p>
-                                <p>
-                                    When evaluating our approach, we achieved an accuracy of 70.3% in detecting novel objects across 16 novel object classes. Moreover, our method demonstrated an accuracy of 66.7% when tasked with detecting novel non-visual concepts.
-                                </p>
+                        </div>
+
+
+                        <h2 class="title is-3"><span class="dcliport">Demo Kitchen Action Anticipation Dataset</span></h2>
+
+
+                        <!-- <h3 class="title is-4">Approach</h3> -->
+                        <div class="content has-text-justified">
+                            <p>
+                                explain the dataset here
+                            </p>
+
+                        </div>
+                        <!-- <section class="section"> -->
+                        <div class="container is-max-desktop">
+
+                            <div class="columns is-centered">
+
+                                <!-- Visual Effects. -->
+                                <div class="column">
+                                    <div class="content">
+                                        <h2 class="title is-5">Sample video from the dataset</h2>
+                                        <img src="static/assets/sample_dataset_video_compressed.mp4" alt="sample_video_1" width="100%">
+                                        <p>
+                                            explain
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="column">
+                                    <div class="content">
+                                        <h2 class="title is-5">Sample video from the dataset</h2>
+                                        <img src="static/assets/sample_dataset_video_1_compressed.mp4" alt="sample_video_2" width="100%">
+                                        <p>
+                                            explain
+                                        </p>
+                                    </div>
+                                </div>
+                                <!--/ Visual Effects. -->
                             </div>
                         </div>
+
+
                 </div>
             </div>
         </div>
