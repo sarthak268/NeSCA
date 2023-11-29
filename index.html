@@ -204,7 +204,7 @@
                                 <div class="column">
                                     <div class="content">
                                         <h2 class="title is-5">Sample video from the dataset</h2>
-                                        <img src="static/assets/sample_video1.gif" alt="sample_video_1" width="40%">
+                                        <img src="static/assets/sample_video1.gif" alt="sample_video_1" width="100%">
                                         <p>
                                             explain
                                         </p>
@@ -220,6 +220,34 @@
                                         </p>
                                     </div>
                                 </div>
+
+                                <script>
+                                    function downloadVideo1() {
+                                        // Replace 'video1_url' with the actual URL of the first video file
+                                        var video1Url = 'https://example.com/path/to/videos/video1.mp4';
+                                        var link = document.createElement('a');
+                                        link.href = video1Url;
+                                        link.download = 'video1.mp4';
+                                        link.click();
+                                    }
+                                
+                                    function downloadVideo2() {
+                                        // Replace 'video2_url' with the actual URL of the second video file
+                                        var video2Url = 'https://example.com/path/to/videos/video2.mp4';
+                                        var link = document.createElement('a');
+                                        link.href = video2Url;
+                                        link.download = 'video2.mp4';
+                                        link.click();
+                                    }
+                                </script>
+
+                                <div class="column">
+                                    <div class="content">
+                                        <button onclick="downloadVideo1()">Download Video 1</button>
+                                        <button onclick="downloadVideo2()">Download Video 2</button>
+                                    </div>
+                                </div>                                
+
                             </div>
                         </div>
 
