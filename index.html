@@ -21,6 +21,10 @@
     <script src="./static/js/index.js"></script>
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Example</title>
 </head>
 
 <body>
@@ -221,35 +225,13 @@
                                     </div>
                                 </div>
 
-                                <script>
-                                    function downloadVideo1() {
-                                        // Replace 'video1_url' with the actual URL of the first video file
-                                        var video1Url = 'https://example.com/path/to/videos/video1.mp4';
-                                        var link = document.createElement('a');
-                                        link.href = video1Url;
-                                        link.download = 'video1.mp4';
-                                        link.click();
-                                    }
-                                
-                                    function downloadVideo2() {
-                                        // Replace 'video2_url' with the actual URL of the second video file
-                                        var video2Url = 'https://example.com/path/to/videos/video2.mp4';
-                                        var link = document.createElement('a');
-                                        link.href = video2Url;
-                                        link.download = 'video2.mp4';
-                                        link.click();
-                                    }
-                                </script>
-
-                                <div class="column">
-                                    <div class="content">
-                                        <button onclick="downloadVideo1()">Download Video 1</button>
-                                        <button onclick="downloadVideo2()">Download Video 2</button>
-                                    </div>
-                                </div>                                
-
                             </div>
                         </div>
+
+
+                        <a href="path/to/your/file.zip" download="filename.zip">
+                            <button>Download File</button>
+                        </a>
 
 
                 </div>
