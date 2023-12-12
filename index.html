@@ -29,27 +29,25 @@
             <div class="container is-max-desktop">
                 <div class="columns is-centered">
                     <div class="column has-text-centered">
-                        <h1 class="title is-1 publication-title">Sample-Efficient Learning <br> of Novel Visual Concepts</h1>
+                        <h1 class="title is-1 publication-title">Let Me Help You! Neuro-Symbolic Short-Context Action Anticipation </h1>
                         <div class="is-size-5 publication-authors">
-                            <span class="author-block">
-                                <a href="https://sarthak268.github.io/"><b>Sarthak Bhagat</b></a><sup>*</sup>,</span>
-                            <span class="author-block">
-                                    <a href="https://simonstepputtis.com"><b>Simon Stepputtis</b></a><sup>*</sup>,</span>
-                            <span class="author-block">
-                                <a href="https://sites.google.com/asu.edu/jcampbell/">Joseph Campbell</a>,</span>
-                            <span class="author-block">
-                                Katia Sycara</a></span>
+                            <span class="author-block"><a href="https://sarthak268.github.io/"><b>Sarthak Bhagat</b></a>,</span>
+                            <span class="author-block"></span>Samuel Li</a></span>
+                            <span class="author-block"><a href="https://sites.google.com/asu.edu/jcampbell/">Joseph Campbell</a>,</span>
+                            <span class="author-block"><a href="https://yaqi-xie.me/">Yaqi Xie</a>,</span>
+                            <span class="author-block">Katia Sycara</a></span>
+                            <span class="author-block"><a href="https://simonstepputtis.com"><b>Simon Stepputtis</b></a>,</span>
                         </div>
                         <div class="is-size-5 publication-authors">
                             <span class="author-block">The Robotics Institute, Carnegie Melon University</span>
                         </div>
-                        <div class="is-size-5 publication-authors">
+                        <!-- <div class="is-size-5 publication-authors">
                             <span class="author-block"><sup>*</sup>Denotes equal contribution</span>
-                        </div>
-                        <br>
-                        <div class="is-size-5 publication-authors">
+                        </div> -->
+                        <!-- <br> -->
+                        <!-- <div class="is-size-5 publication-authors">
                             <span class="author-block">Spotlight Presentation at the <b><i>Conference on Lifelong Learning Agents</i></b> - CoLLAs 2023</span>
-                        </div>
+                        </div> -->
                         <div class="column has-text-centered">
                             <div class="publication-links">
                                 <!-- PDF Link. -->
@@ -110,12 +108,13 @@
                     <h2 class="title is-3">Abstract</h2>
                     <div class="content has-text-justified">
                         <p>
-                            Despite the advances made in visual object recognition, state-of-the-art deep learning models struggle to effectively recognize novel objects in a few-shot setting where only a limited number of examples are provided. Unlike humans who excel at such tasks,
-                            these models often fail to leverage known relationships between entities in order to draw conclusions about such objects. In this work, we show that incorporating a symbolic knowledge graph into a state-of-the-art recognition
-                            model enables a new approach for effective few-shot classification. In our proposed neuro-symbolic architecture and training methodology, the knowledge graph is augmented with additional relationships extracted from a small
-                            set of examples, improving its ability to recognize novel objects by considering the presence of interconnected entities. Unlike existing few-shot classifiers, we show that this enables our model to incorporate not only objects
-                            but also abstract concepts and affordances. The existence of the knowledge graph also makes this approach amenable to interpretability through analysis of the relationships contained within it. We empirically show that our
-                            approach outperforms current state-of-the-art few-shot multi-label classification methods on the COCO dataset and evaluate the addition of abstract concepts and affordances on the Visual Genome dataset.
+                            Being able to anticipate the future actions of a human user from a short observation is a crucial capability for effectively understanding user behavior, human-robot interaction, and many others. 
+                            However, prior end-to-end work performing such prediction often requires long observations, particularly when predicting sequences of future actions, i.e., multiple steps.
+                            Predicting such actions requires not only the understanding of the user in isolation but also other entities and their respective affordances in their immediate surroundings. 
+                            In this work, we propose to represent such affordances in a symbolic manner through a knowledge graph and utilize it to alter the attention mechanism of transformer-based architectures. 
+                            We improve the attention mechanism by boosting the attention between different feature sets by imbuing it with symbolic knowledge.
+                            With this neuro-symbolic architecture, we demonstrate in extensive experiments that our approach outperforms current state-of-the-art methods for long-term action anticipation using only short video contexts by up to $9\%$ on two benchmarks: 50 Salads and Breakfast.
+                            Finally, we demonstrate how such an action anticipation framework can be utilized for human-robot interaction by preparing salads in a table-top manipulation setting, utilizing our framework to proactively assist the user in their preparation task. 
                         </p>
                     </div>
                 </div>
@@ -160,7 +159,6 @@
                                 <!-- Visual Effects. -->
                                 <div class="column">
                                     <div class="content">
-                                        <h2 class="title is-5">Demo 111</h2>
                                         <img src="static/assets/node_addition_attr.png" alt="Demo1" width="100%">
                                         <p>
                                             Skill description
@@ -200,18 +198,10 @@
 
                             <div class="columns is-centered">
 
-                                <!-- Visual Effects. -->
-                                <!-- <div class="column">
-                                    <div class="content">
-                                        <h3 class="title is-5">Pick vegetables/cheese and place them in the bowl</h2>
-                                        <img src="static/assets/sample_video1.gif" alt="sample_video_1" width="100%">
-                                    </div>
-                                </div> -->
-
                                 <div class="column">
                                     <div class="content">
-                                        <h2 class="title is-5">Pick Vinegar/Salt/Pepper and add it to the dressing</h2>
-                                        <img src="static/assets/skill_add_vinegar_compressed.gif" alt="sample_video_1" width="100%">
+                                        <h2 class="title is-5">Add Vinegar</h2>
+                                        <img src="static/assets/skill_add_vinegar.gif" alt="sample_video_1" width="100%">
                                         <!-- <p>
                                             explain
                                         </p> -->
@@ -220,11 +210,50 @@
 
                                 <div class="column">
                                     <div class="content">
-                                        <h2 class="title is-5">Handover spatula for mixing</h2>
-                                        <img src="static/assets/skill_hand_over_compressed.gif" alt="sample_video_1" width="100%">
-                                        <!-- <p>
-                                            explain
-                                        </p> -->
+                                        <h2 class="title is-5">Hand Over Spatula</h2>
+                                        <img src="static/assets/skill_hand_over.gif" alt="sample_video_1" width="100%">
+                                    </div>
+                                </div>
+
+                                <div class="column">
+                                    <div class="content">
+                                        <h2 class="title is-5">Pick and Place Tomato</h2>
+                                        <img src="static/assets/skill_put_tomato.gif" alt="sample_video_1" width="100%">
+                                    </div>
+                                </div>
+
+                                <div class="column">
+                                    <div class="content">
+                                        <h2 class="title is-5">Add Pepper</h2>
+                                        <img src="static/assets/skill_add_pepper.gif" alt="sample_video_1" width="100%">
+                                    </div>
+                                </div>
+
+                                <div class="column">
+                                    <div class="content">
+                                        <h2 class="title is-5">Pick and Place Cheese</h2>
+                                        <img src="static/assets/skill_pick_cheese.gif" alt="sample_video_1" width="100%">
+                                    </div>
+                                </div>
+
+                                <div class="column">
+                                    <div class="content">
+                                        <h2 class="title is-5">Add Dressing</h2>
+                                        <img src="static/assets/skill_add_dressing.gif" alt="sample_video_1" width="100%">
+                                    </div>
+                                </div>
+
+                                <div class="column">
+                                    <div class="content">
+                                        <h2 class="title is-5">Pick and Place Cucumber</h2>
+                                        <img src="static/assets/skill_put_cucumber.gif" alt="sample_video_1" width="100%">
+                                    </div>
+                                </div>
+
+                                <div class="column">
+                                    <div class="content">
+                                        <h2 class="title is-5">Add Salt</h2>
+                                        <img src="static/assets/skill_add_salt.gif" alt="sample_video_1" width="100%">
                                     </div>
                                 </div>
                                 
@@ -238,7 +267,7 @@
                         <!-- <h3 class="title is-4">Approach</h3> -->
                         <div class="content has-text-justified">
                             <p>
-                                explain the dataset here
+                                We open-source the collected trajectories in our real-world kitchen setup. This dataset promotes the application of action anticipation from videos for the purpose of real-world human robot interaction. 
                             </p>
 
                         </div>
