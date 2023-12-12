@@ -141,13 +141,16 @@
 
                 <div class="rows is-centered ">
                     <di v class="row is-full-width">
-                        <h2 class="title is-3"><span class="dcliport">Human-Robot Collaboration Demonstrations</span></h2>
+                        <h2 class="title is-3"><span class="dcliport">Human-Robot Collaboration Demonstration</span></h2>
 
 
                         <!-- <h3 class="title is-4">Approach</h3> -->
                         <div class="content has-text-justified">
                             <p>
-                                Demo 1
+                                We present a sample video showcasing the humans robot collaboration facilitated by our system. 
+                                In this scenario, a robot observes human actions through a top-view RGB camera. 
+                                It employs our novel neurosymbolic action anticipation framework, NeSCA, to predict the sequence of actions that the human will most likely do. 
+                                Subsequently, the robot assists the individual by executing actions it is confident about based on its predictions.
                             </p>
 
                         </div>
@@ -159,12 +162,17 @@
                                 <!-- Visual Effects. -->
                                 <div class="column">
                                     <div class="content">
-                                        <img src="static/assets/node_addition_attr.png" alt="Demo1" width="100%">
-                                        <p>
+                                        <!-- <img src="static/assets/node_addition_attr.png" alt="Demo1" width="100%"> -->
+                                        <video width="100%" controls>
+                                            <source src="static/assets/hri1.mp4" type="video/mp4" width="50%">
+                                            Your browser does not support the video tag.
+                                        </video>
+                                        <!-- <p>
                                             Skill description
-                                        </p>
+                                        </p> -->
                                     </div>
-                                </div>
+                                </div> 
+
                                 <!--/ Visual Effects. -->
 
                                 <!-- Matting. -->
@@ -189,7 +197,9 @@
                         <!-- <h3 class="title is-4">Approach</h3> -->
                         <div class="content has-text-justified">
                             <p>
-                                Our skill library ... explain
+                                We perform the actions anticipated by NeSCA by utilizing a pre-defined skill library {S<sub>0</sub>, S<sub>1</sub>, S<sub>2</sub> ... S<sub>m</sub>} where each high-level skill S<sub>i</sub> corresponds to a specific sequence of low-level control inputs.
+                                The skills in the library are broadly categorized into three "grasp types": a top-down grasp, suitable for pick-and-place actions with items like vegetables; a sideways grasp, ideal for picking up and pouring objects such as olive oil or vinegar bottles; and an aligned grasp, designed for handling oriented tools like knives and spatulas. 
+                                The aligned grasp feature is specifically engineered to bring and hand over tools to a human collaborator. In this process, the robot first brings the instructed tool near the potential area of use for easy accessibility. 
                             </p>
 
                         </div>
@@ -287,7 +297,7 @@
 
                                 <div class="column">
                                     <div class="content">
-                                        <img src="static/assets/sample_video2.gif" alt="sample_video_1_2" width="100%" class="sample-video">
+                                        <img src="static/assets/sample_video2.gif" alt="sample_video_1_2" width="100%" >
                                     </div>
                                 </div>
 
@@ -295,33 +305,8 @@
                         </div>
 
 
-                        <h2 class="title is-5">Download our dataset !</h2>
-                        <div class="column">
-                            <div class="content">
-                                <button onclick="downloadVideo1()">Download Videos</button>
-                                <button onclick="downloadVideo2()">Download Labels</button>
-                            </div>
-                        </div>
-
-                        <script>
-                            function downloadVideo1() {
-                                // Replace 'video1_url' with the actual URL of the first video file
-                                var video1Url = 'https://example.com/path/to/videos/video1.mp4';
-                                var link = document.createElement('a');
-                                link.href = video1Url;
-                                link.download = 'video1.mp4';
-                                link.click();
-                            }
+                        
                     
-                            function downloadVideo2() {
-                                // Replace 'video2_url' with the actual URL of the second video file
-                                var video2Url = 'https://example.com/path/to/videos/video2.mp4';
-                                var link = document.createElement('a');
-                                link.href = video2Url;
-                                link.download = 'video2.mp4';
-                                link.click();
-                            }
-                        </script>
 
                 </div>
             </div>
