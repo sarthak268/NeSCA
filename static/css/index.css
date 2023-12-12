@@ -155,3 +155,8 @@ body {
 #interpolation-image-wrapper img {
   border-radius: 5px;
 }
+
+.sample-video {
+  display: block;
+  margin: 0 auto; /* This centers the images within their parent columns */
+}
