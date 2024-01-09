@@ -98,13 +98,14 @@
                     <h2 class="title is-3">Abstract</h2>
                     <div class="content has-text-justified">
                         <p>
-                            Being able to anticipate the future actions of a human user from a short observation is a crucial capability for effectively understanding user behavior, human-robot interaction, and many others. 
-                            However, prior end-to-end work performing such prediction often requires long observations, particularly when predicting sequences of future actions, i.e., multiple steps.
-                            Predicting such actions requires not only the understanding of the user in isolation but also other entities and their respective affordances in their immediate surroundings. 
-                            In this work, we propose to represent such affordances in a symbolic manner through a knowledge graph and utilize it to alter the attention mechanism of transformer-based architectures. 
-                            We improve the attention mechanism by boosting the attention between different feature sets by imbuing it with symbolic knowledge.
-                            With this neuro-symbolic architecture, we demonstrate in extensive experiments that our approach outperforms current state-of-the-art methods for long-term action anticipation using only short video contexts by up to 9% on two benchmarks: 50 Salads and Breakfast.
-                            Finally, we demonstrate how such an action anticipation framework can be utilized for human-robot interaction by preparing salads in a table-top manipulation setting, utilizing our framework to proactively assist the user in their preparation task. 
+                        In an era where robots become available to the general public, the applicability of assistive robotics extends across numerous aspects of daily life, including in-home robotics.
+                        This work presents a novel approach for such systems, leveraging long-horizon action anticipation from short-observation contexts.
+                        In an assistive cooking task, we demonstrate that predicting human intention leads to effective collaboration between humans and robots.
+                        Compared to prior approaches, our method halves the required observation time of human behavior before accurate future predictions can be made, thus, allowing for quick and effective task support from short contexts. 
+                        To provide sufficient context in such scenarios, our proposed method analyzes the human user and their interaction with surrounding scene objects by imbuing the system with additional domain knowledge, encoding the scene object's affordances. 
+                        We integrate this knowledge into a transformer-based action anticipation architecture, which alters the attention mechanism between different visual features by either boosting or attenuating the attention between them. 
+                        Through this approach, we achieve an up to $9\%$ improvement on two common action anticipation benchmarks, namely 50Salads and Breakfast.
+                        After predicting a sequence of future actions, our system selects an appropriate assistive action that is subsequently executed on a robot for a joint salad preparation task between a human and a robot. 
                         </p>
                     </div>
                 </div>
